@@ -1,0 +1,23 @@
+{
+  "name": "medchat-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "socket.io-client": "4.8.1"
+  },
+  "devDependencies": {
+    "typescript": "5.6.2",
+    "@types/node": "20.12.12",
+    "@types/react": "18.3.5",
+    "@types/react-dom": "18.3.0"
+  }
+}
